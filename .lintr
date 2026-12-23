@@ -1,0 +1,7 @@
+linters: linters_with_defaults(
+    line_length_linter(80),
+    assignment_linter(allow_right_assign = TRUE),
+    commented_code_linter = NULL,
+    object_usage_linter = NULL  # Disables "no visible global function"
+  )
+encoding: "UTF-8"

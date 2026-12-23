@@ -1,0 +1,80 @@
+# Julia
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+deps/deps.jl
+docs/build/
+docs/site/
+
+# R
+.Rproj.user/
+.RData
+.Rhistory
+.Rapp.history
+*.Rproj
+.httr-oauth
+*_cache/
+/cache/
+*.utf8.md
+*.knit.md
+.Renviron
+
+# renv - keep renv.lock but ignore library
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/sandbox/
+renv/staging/
+
+# Devenv
+.devenv*
+devenv.local.nix
+
+# direnv
+.direnv/
+
+# IDE and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Build artifacts
+*.so
+*.dylib
+*.dll
+
+# Python
+__pycache__/
+*.egg-info/
+
+# Build outputs and local tool directories
+.claude/
+output/
+.make/
+.conda-env/
+
+# Licensed retail data and intermediate files
+/data/raw/
+/data/retail-work/
+/data/all_pi.csv
+/data/all_pi_county_level.csv
+/data/retail-policy/Module_exemptions_by_state.dta
+/data/retail-policy/taxability.csv.gz

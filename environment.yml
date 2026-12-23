@@ -1,0 +1,9 @@
+name: ghmtv
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.12
+  - pip
+  - pip:
+      - -r requirements-lock.txt
+      - -e .

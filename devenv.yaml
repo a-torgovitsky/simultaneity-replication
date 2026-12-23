@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=https://devenv.sh/devenv.schema.json
+inputs:
+  nixpkgs:
+    url: github:cachix/devenv-nixpkgs/rolling
+  # Julia 1.12.5, as in the Makefile and scriptflow_ghmtv/sflow.py. This
+  # nixpkgs revision (March 2026) is one where julia-bin is 1.12.5. The rolling
+  # nixpkgs above has julia-bin 1.12.6.
+  nixpkgs-julia:
+    url: github:NixOS/nixpkgs/5fb81388cccb4b854b9b3dafb875f87378e153a6
+
+# If you're using non-OSS software, you can set allowUnfree to true.
+allowUnfree: true

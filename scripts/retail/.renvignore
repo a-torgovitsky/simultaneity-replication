@@ -1,0 +1,2 @@
+# The raw-data scripts use their own renv.lock and WORK/library.
+*.R

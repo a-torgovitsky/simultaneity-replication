@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scriptflow-ghmtv"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy==2.4.4",
+    "ruff>=0.11",
+    "scriptflow @ git+https://github.com/tlamadon/scriptflow.git@97951073bca24bd355f216ffb1126acc72a47aca",
+]
+
+[project.scripts]
+scriptflow_ghmtv = "scriptflow_ghmtv.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[tool.ruff]
+line-length = 80
+indent-width = 2
